@@ -311,10 +311,6 @@ paths:
                     examples:
                       NEW_SESSION_INCOMING (session-invitation):
                         $ref: "#/components/examples/NEW_SESSION_INCOMING"
-                      NEW_SESSION_WITH_HISTORY_INFO_TRANSLATION_AND_FORWARDING (session-invitation):
-                        $ref: "#/components/examples/NEW_SESSION_WITH_HISTORY_INFO_TRANSLATION_AND_FORWARDING"
-                      NEW_SESSION_WITH_HISTORY_INFO_BUSY_FORWARDING (session-invitation):
-                        $ref: "#/components/examples/NEW_SESSION_WITH_HISTORY_INFO_BUSY_FORWARDING"
                       NEW_SESSION_WITH_RETARGETING_ADDRESSES (session-invitation):
                         $ref: "#/components/examples/NEW_SESSION_WITH_RETARGETING_ADDRESSES"
                       NEW_SESSION_WITH_FORWARDED_FROM_ADDRESS (session-invitation):
